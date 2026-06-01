@@ -14,6 +14,7 @@ Thumbs.db
 # 编辑器配置
 .vscode/
 .idea/
+.claude/
 
 # 环境变量
 .env
