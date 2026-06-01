@@ -15,12 +15,12 @@
 static-resume-builder/
 ├── templates/              # 模板文件
 │   ├── default.html        # 默认HTML模板
-│   ├── default.css        # 默认CSS模板样式
-│   └── images/            # 模板图片资源
-├── scripts/               # 脚本文件
-│   └── generate.js        # 生成脚本
-├── package.json           # 项目配置
-└── README.md              # 项目说明
+│   ├── default.css         # 默认CSS模板样式
+│   └── images/             # 模板图片资源
+├── scripts/                # 脚本文件
+│   └── generate.js         # 生成脚本
+├── package.json            # 项目配置
+└── README.md               # 项目说明
 ```
 
 ## 快速开始
