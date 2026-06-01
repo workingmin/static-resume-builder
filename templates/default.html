@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$name$ - 个人简历</title>
+  <link rel="stylesheet" href="resume.css">
+</head>
+<body>
+  <!-- 顶部深蓝色横幅 -->
+  <div class="top-banner">
+    <span class="banner-title">RESUME</span>
+  </div>
+
+  <div class="resume-container">
+    <!-- 左侧边栏 -->
+    <aside class="sidebar">
+      <!-- 头像区域 -->
+      <div class="avatar-section">
+        $if(avatar)$
+        <img src="$avatar$" alt="头像" class="avatar">
+        $else$
+        <img src="images/avatar_toc_male11.png" alt="头像" class="avatar">
+        $endif$
+      </div>
+
+      <!-- 基本信息 -->
+      <div class="section">
+        <h3 class="section-title">基本信息</h3>
+        <div class="info-item">
+          <span class="label">年龄：</span><span class="value">$age$</span>
+        </div>
+        <div class="info-item">
+          <span class="label">最高学历：</span><span class="value">$education$</span>
+        </div>
+        <div class="info-item">
+          <span class="label">居住地：</span><span class="value">$residence$</span>
+        </div>
+        <div class="info-item">
+          <span class="label">工作年限：</span><span class="value">$work_years$</span>
+        </div>
+        <div class="info-item">
+          <span class="label">离职状态：</span><span class="value">$status$</span>
+        </div>
+      </div>
+
+      <!-- 作品链接 -->
+      <div class="section">
+        <h3 class="section-title">作品链接</h3>
+        <a href="$github_url$" class="github-link" target="_blank">$github_url$</a>
+        <p class="link-desc">$github_desc$</p>
+      </div>
+
+      <!-- 掌握技能 -->
+      <div class="section">
+        <h3 class="section-title">掌握技能</h3>
+        <div class="skill-category">
+          <p class="category-title">专业技能类</p>
+          <div class="skill-tags">
+            $for(tech_skills)$
+            <span class="skill-tag">$tech_skills$</span>
+            $endfor$
+          </div>
+        </div>
+        <div class="skill-category">
+          <p class="category-title">资格证书</p>
+          <p class="cert-text">$certificates$</p>
+        </div>
+      </div>
+    </aside>
+
+    <!-- 右侧主内容区 -->
+    <main class="main-content">
+      <!-- 头部个人信息 -->
+      <header class="header-info">
+        <div class="name-title">
+          <h1 class="name">$name$</h1>
+          <div class="info-line">
+            <span class="info-item">意向职位：$position$</span>
+          </div>
+          <div class="info-line">
+            <span class="info-item">意向城市：$target_city$</span>
+          </div>
+          <div class="info-line contact-info">
+            <span class="info-item">📞 $phone$ &nbsp;&nbsp; 📧 $email$</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Markdown 渲染内容 -->
+      <div class="content-body">
+        $body$
+      </div>
+    </main>
+  </div>
+</body>
+</html>

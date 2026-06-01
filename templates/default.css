@@ -1,0 +1,324 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Microsoft YaHei", "Helvetica Neue", sans-serif;
+}
+
+body {
+  background-color: #f0f2f5;
+  line-height: 1.6;
+}
+
+/* 顶部深蓝色横幅 */
+.top-banner {
+  background-color: #1a3c7d;
+  height: 40px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 30px;
+}
+.banner-title {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* 简历整体容器 */
+.resume-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* 左侧边栏 */
+.sidebar {
+  width: 300px;
+  background-color: #f5f7fa;
+  padding: 30px 20px;
+  border-right: 1px solid #e0e0e0;
+}
+
+/* 头像区域 */
+.avatar-section {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 4px;
+  object-fit: cover;
+  border: 3px solid #1a3c7d;
+}
+.avatar-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 4px;
+  background-color: #1a3c7d;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 14px;
+}
+
+/* 边栏通用样式 */
+.section {
+  margin-bottom: 30px;
+}
+.section-title {
+  color: #1a3c7d;
+  font-size: 18px;
+  border-bottom: 1px solid #d0d7e3;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+.info-item {
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.label {
+  color: #666;
+  font-weight: 500;
+}
+.value {
+  color: #333;
+}
+
+/* 技能样式 */
+.skill-category {
+  margin-bottom: 15px;
+}
+.category-title {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.skill-tag {
+  background-color: #e0e9f5;
+  color: #1a3c7d;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+.cert-text {
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 作品链接 */
+.github-link {
+  color: #1a3c7d;
+  text-decoration: none;
+  font-size: 14px;
+  word-break: break-all;
+}
+.github-link:hover {
+  text-decoration: underline;
+}
+.link-desc {
+  font-size: 13px;
+  color: #666;
+  margin-top: 5px;
+}
+
+/* 右侧主内容区 */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+/* 头部个人信息 */
+.header-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 20px;
+}
+.name .name {
+  font-size: 28px;
+  color: #1a3c7d;
+  margin-bottom: 10px;
+}
+.info-line {
+  margin-bottom: 5px;
+}
+.info-item {
+  font-size: 16px;
+  color: #333;
+}
+.contact-info {
+  margin-top: 8px;
+}
+.contact-info .info-item {
+  font-size: 14px;
+  color: #333;
+}
+
+/* 正文内容样式 */
+.content-body h2 {
+  color: #000; /* 模块名称：黑色 */
+  font-size: 20px;
+  margin: 25px 0 15px;
+  border-left: 4px solid #1a3c7d;
+  padding-left: 10px;
+}
+.content-body h3 {
+  color: #1a3c7d; /* 各段落标题：深蓝（与模块名称黑色错落） */
+  font-size: 17px;
+  margin: 15px 0 5px;
+}
+
+/* 工作经历 / 项目经历：名称 ⇥ 机构 ⇥ 在职时间 同行，制表位对齐（名称列/机构列左对齐成列），时间右对齐，标题深蓝 */
+.entry-item {
+  margin: 15px 0;
+}
+.entry-head {
+  display: flex;
+  align-items: baseline;
+}
+.entry-name {
+  color: #1a3c7d;
+  font-size: 17px;
+  font-weight: bold;
+}
+.entry-org {
+  color: #1a3c7d;
+  font-size: 15px;
+}
+.entry-time {
+  color: #1a3c7d;
+  font-size: 14px;
+  white-space: nowrap;
+  margin-left: auto; /* 在职时间推至最右，右对齐 */
+}
+.entry-desc {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 14px;
+  color: #444;
+}
+/* 制表位列宽：工作经历职位较短，项目经历项目名较长 */
+.entry-head--work .entry-name {
+  min-width: 96px;
+}
+.entry-head--project .entry-name {
+  min-width: 210px;
+}
+
+/* 教育经历：学校 + 学历 + ·学制类型 同行（时间右对齐），下方依次为 专业、专业描述 */
+.edu-item {
+  margin: 15px 0;
+}
+.edu-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.edu-head-left {
+  display: flex;
+  align-items: baseline;
+}
+.edu-school {
+  color: #1a3c7d;
+  font-size: 17px;
+  font-weight: bold;
+  margin-right: 16px;
+}
+.edu-tag {
+  color: #1a3c7d;
+  font-size: 14px;
+  margin-right: 8px;
+}
+.edu-time {
+  color: #1a3c7d;
+  font-size: 14px;
+  white-space: nowrap;
+}
+.edu-major {
+  color: #444;
+  font-size: 14px;
+  margin: 4px 0 0;
+}
+.edu-desc {
+  color: #666;
+  font-size: 13px;
+  margin: 4px 0 0;
+}
+
+/* 语言能力：每个语言为「语言-熟练程度」标签，横向排列自动换行 */
+.language-ability-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.language-ability-item {
+  background-color: #e0e9f5;
+  color: #1a3c7d;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+.content-body strong {
+  color: #1a3c7d;
+  font-size: 14px;
+  float: right;
+}
+.content-body p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 10px;
+  text-align: justify;
+}
+.content-body ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #444;
+}
+/* 个人优势：顶层有序列表序号与模块标题“个人优势”的“个”左对齐（4px 边框 + 10px 内边距 = 14px） */
+.content-body > ol {
+  list-style-position: inside;
+  margin: 0 0 15px;
+  padding-left: 14px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* 打印适配 */
+@media print {
+  body {
+    background: none;
+  }
+  .resume-container {
+    box-shadow: none;
+  }
+  .top-banner {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .sidebar {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .skill-tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

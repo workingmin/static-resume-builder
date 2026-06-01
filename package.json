@@ -1,0 +1,16 @@
+{
+  "name": "static-resume-builder",
+  "version": "1.0.0",
+  "description": "将 Markdown 格式的简历绑定到自定义 HTML/CSS 模板，自动生成静态 HTML 简历。",
+  "type": "module",
+  "bin": {
+    "generate-resume": "scripts/generate.js"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.js"
+  },
+  "dependencies": {
+    "marked": "^12.0.0"
+  },
+  "license": "MIT"
+}

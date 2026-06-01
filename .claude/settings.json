@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(echo \"exit: $?\")",
+      "Bash(grep -nA3 \"edu-tag\\\\|edu-time\" output/resume.css)"
+    ]
+  }
+}
